@@ -1,0 +1,93 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\MINEDUCYT\\OneDrive\\Documentos\\Tecno Arci\\Practica 3 \u0027A\u0027 Acceso a Datos\\Aspx\\QueryString19881837\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FB9B9993-F7AB-40C4-844B-68499A4B3C48}|QueryString19881837.csproj|c:\\users\\mineducyt\\onedrive\\documentos\\tecno arci\\practica 3 \u0027a\u0027 acceso a datos\\aspx\\querystring19881837\\querystrings.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB9B9993-F7AB-40C4-844B-68499A4B3C48}|QueryString19881837.csproj|solutionrelative:querystrings.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB9B9993-F7AB-40C4-844B-68499A4B3C48}|QueryString19881837.csproj|C:\\Users\\MINEDUCYT\\OneDrive\\Documentos\\Tecno Arci\\Practica 3 \u0027A\u0027 Acceso a Datos\\Aspx\\QueryString19881837\\productconfirmquerystrings.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB9B9993-F7AB-40C4-844B-68499A4B3C48}|QueryString19881837.csproj|solutionrelative:productconfirmquerystrings.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB9B9993-F7AB-40C4-844B-68499A4B3C48}|QueryString19881837.csproj|C:\\Users\\MINEDUCYT\\OneDrive\\Documentos\\Tecno Arci\\Practica 3 \u0027A\u0027 Acceso a Datos\\Aspx\\QueryString19881837\\productconfirmquerystrings.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FB9B9993-F7AB-40C4-844B-68499A4B3C48}|QueryString19881837.csproj|solutionrelative:productconfirmquerystrings.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB9B9993-F7AB-40C4-844B-68499A4B3C48}|QueryString19881837.csproj|C:\\Users\\MINEDUCYT\\OneDrive\\Documentos\\Tecno Arci\\Practica 3 \u0027A\u0027 Acceso a Datos\\Aspx\\QueryString19881837\\querystrings.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FB9B9993-F7AB-40C4-844B-68499A4B3C48}|QueryString19881837.csproj|solutionrelative:querystrings.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductConfirmQueryStrings.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\OneDrive\\Documentos\\Tecno Arci\\Practica 3 \u0027A\u0027 Acceso a Datos\\Aspx\\QueryString19881837\\ProductConfirmQueryStrings.aspx.cs",
+              "RelativeDocumentMoniker": "ProductConfirmQueryStrings.aspx.cs",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\OneDrive\\Documentos\\Tecno Arci\\Practica 3 \u0027A\u0027 Acceso a Datos\\Aspx\\QueryString19881837\\ProductConfirmQueryStrings.aspx.cs",
+              "RelativeToolTip": "ProductConfirmQueryStrings.aspx.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwCYAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T02:49:03.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductConfirmQueryStrings.aspx",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\OneDrive\\Documentos\\Tecno Arci\\Practica 3 \u0027A\u0027 Acceso a Datos\\Aspx\\QueryString19881837\\ProductConfirmQueryStrings.aspx",
+              "RelativeDocumentMoniker": "ProductConfirmQueryStrings.aspx",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\OneDrive\\Documentos\\Tecno Arci\\Practica 3 \u0027A\u0027 Acceso a Datos\\Aspx\\QueryString19881837\\ProductConfirmQueryStrings.aspx",
+              "RelativeToolTip": "ProductConfirmQueryStrings.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-19T02:43:41.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "QueryStrings.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\OneDrive\\Documentos\\Tecno Arci\\Practica 3 \u0027A\u0027 Acceso a Datos\\Aspx\\QueryString19881837\\QueryStrings.aspx.cs",
+              "RelativeDocumentMoniker": "QueryStrings.aspx.cs",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\OneDrive\\Documentos\\Tecno Arci\\Practica 3 \u0027A\u0027 Acceso a Datos\\Aspx\\QueryString19881837\\QueryStrings.aspx.cs",
+              "RelativeToolTip": "QueryStrings.aspx.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAABUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T02:34:23.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "QueryStrings.aspx",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\OneDrive\\Documentos\\Tecno Arci\\Practica 3 \u0027A\u0027 Acceso a Datos\\Aspx\\QueryString19881837\\QueryStrings.aspx",
+              "RelativeDocumentMoniker": "QueryStrings.aspx",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\OneDrive\\Documentos\\Tecno Arci\\Practica 3 \u0027A\u0027 Acceso a Datos\\Aspx\\QueryString19881837\\QueryStrings.aspx",
+              "RelativeToolTip": "QueryStrings.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-19T01:23:22.767Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
